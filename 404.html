@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <!-- "Page not found" page. GitHub shows it whenever someone opens an address that doesn't exist.
+       The file must stay at the top level and keep the name 404.html -->
+  <!-- Makes every link below start from the top of the site, whatever address the visitor typed -->
+  <base href="/" />
+  <!-- Makes the page fit phone screens -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page Not Found | Mainalign Suspension</title>
+  <meta name="robots" content="noindex" />
+  <link rel="icon" type="image/png" href="favicon.png?v=2" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <meta name="theme-color" content="#0a1628" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Navigation bar: logo and menu (a copy of the one on the other pages) -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="./" class="nav-logo">
+        <img src="mainalign-logo.png" alt="Mainalign Suspension Logo" class="mainalign-logo" />
+        <div class="nav-logo-text">Mainalign Suspension</div>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="./">Home</a>
+        <a href="services/">Services</a>
+        <!-- <a href="gallery/">Gallery</a> -->
+        <a href="about/">About Us</a>
+        <div class="nav-cta"><a href="./#cta-section" class="btn btn-primary btn-sm">Contact Us</a></div>
+      </div>
+      <!-- Menu button, only shows on phones -->
+      <button class="nav-toggle" id="navToggle"
+        aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <!-- Message and links to the main pages -->
+  <header class="page-header">
+    <div class="container">
+      <div class="page-header-content">
+        <h1>Page Not Found</h1>
+        <p>Sorry, we couldn't find that page. It may have moved when we updated our website.</p>
+      </div>
+    </div>
+  </header>
+  <section class="section">
+    <div class="container" style="display:flex;flex-wrap:wrap;gap:var(--sp-4);justify-content:center">
+      <a href="./" class="btn btn-primary">Home</a>
+      <a href="services/" class="btn btn-primary">Our Services</a>
+      <a href="about/" class="btn btn-primary">About Us</a>
+      <a href="./#cta-section" class="btn btn-primary">Contact Us</a>
+    </div>
+  </section>
+
+  <!-- Footer (a copy of the one on the other pages) -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Logo, short description and social media links -->
+        <div class="footer-brand">
+          <a href="./" class="nav-logo">
+            <img src="mainalign-logo.png" alt="Mainalign Suspension Logo" class="mainalign-logo" />
+            <div class="nav-logo-text" style="color:var(--white);">Mainalign Suspension</div>
+          </a>
+          <p>Sydney's trusted wheel alignment, steering and suspension specialists since 2004. Precision workmanship,
+            honest
+            advice, and long-lasting results.</p>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/mainalign/" target="_blank" rel="noopener noreferrer"
+              aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
+              </svg></a>
+            <a href="https://www.instagram.com/mainalign_suspension/" target="_blank" rel="noopener noreferrer"
+              aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" />
+                <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg></a>
+          </div>
+        </div>
+        <div>
+          <!-- Footer: page links -->
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="./">Home</a></li>
+            <li><a href="services/">Services</a></li>
+            <li><a href="about/">About Us</a></li>
+            <li><a href="./#cta-section">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <!-- Footer: links to each service on the Services page -->
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services/#wheel-alignments">Wheel Alignments</a></li>
+            <li><a href="services/#suspension">Suspension Repairs</a></li>
+            <li><a href="services/#steering">Steering Repairs</a></li>
+            <li><a href="services/#lift-kits">4x4 Lift Kits</a></li>
+            <li><a href="services/#shock-absorbers">Shock Absorbers</a></li>
+            <li><a href="services/#vintage">Vintage Cars</a></li>
+            <li><a href="services/#brakes">Brakes</a></li>
+            <li><a href="services/#tyres">Tyres</a></li>
+          </ul>
+        </div>
+        <div>
+          <!-- Footer: phone, email, address and opening hours -->
+          <h4>Contact</h4>
+          <ul class="footer-contact">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path
+                  d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
+              </svg>
+              <div><a href="tel:0296048155">(02) 9604 8155</a></div>
+            </li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+              <div><a href="mailto:admin@mainalign.com.au">admin@mainalign.com.au</a></div>
+            </li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <div><a
+                  href="https://www.google.com/maps/place/Mainalign+Suspension/data=!4m2!3m1!1s0x0:0x5bb475f7c0dafbcc?sa=X&ved=1t:2428&ictx=111"
+                  target="_blank" rel="noopener noreferrer">4/10 Long Street<br>Smithfield NSW 2164</a></div>
+            </li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10" />
+                <polyline points="12 6 12 12 16 14" />
+              </svg>
+              <div>Mon to Fri, 8am to 5pm</div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <!-- Copyright line and website credit -->
+      <div class="footer-bottom"><span>&copy; 2026 Mainalign Suspension. All rights reserved.</span>
+        <span>Designed and developed by <a href="https://avwebstudio.com.au/" target="_blank"
+            rel="noopener noreferrer">AV Web Studio</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+
+</html>

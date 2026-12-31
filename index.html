@@ -1721,15 +1721,15 @@
         <p>Don't wait until small problems become expensive repairs. Get your vehicle inspected by specialists who care.
         </p>
 
-        <!-- Contact form: FormSubmit emails enquiries to the address in "action". The checks and red prompts are in main.js -->
-        <form id="ctaContactForm" class="ctaf-form" action="https://formsubmit.co/admin@mainalign.com.au" method="POST"
+        <!-- Contact form: Web3Forms emails enquiries to the address linked to "access_key" below. The checks and red prompts are in main.js -->
+        <form id="ctaContactForm" class="ctaf-form" action="https://api.web3forms.com/submit" method="POST"
           novalidate>
           <!-- Hidden form settings, including the subject line of the enquiry email -->
-          <input type="hidden" name="_captcha" value="false" />
-          <input type="hidden" name="_template" value="table" />
-          <input type="hidden" name="_subject" value="New enquiry from the Mainalign website" />
+          <input type="hidden" name="access_key" value="c34fc586-79f5-4201-9d15-bc2abbdd9631" />
+          <input type="hidden" name="subject" value="New enquiry from the Mainalign website" />
+          <input type="hidden" name="from_name" value="Mainalign website" />
           <!-- Spam trap: people can't see this box, but spam bots fill it in -->
-          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />
 
           <!-- First name and last name -->
           <div class="ctaf-row">
